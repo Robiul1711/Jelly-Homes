@@ -7,7 +7,7 @@ export default {
   theme: {
   	extend: {
   		fontFamily: {
-  			plus: 'Plus Jakarta Sans, serif'
+			helvetica: 'HelveticaNeue, sans-serif'
   		},
   		boxShadow: {
   			custom: '0px 4px 16.2px 2px rgba(0, 0, 0, 0.20)'
@@ -18,9 +18,9 @@ export default {
   			sm: 'calc(var(--radius) - 4px)'
   		},
   		colors: {
-  			primary: '#22404B',
-  			secondary: '#5A5C5F',
-  			dark: '#000'
+  			primary: '#FC8A03',
+  			secondary: '#767676',
+  			dark: '#333'
   		},
   		backgroundImage: {
   			banner: 'linear-gradient(329deg, rgba(87, 33, 33, 0.90) 0.75%, #474747 96.85%)'
