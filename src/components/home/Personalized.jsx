@@ -52,14 +52,14 @@ const Personalized = () => {
   return (
     <motion.div 
       id='contact' 
-      className='section-padding-x pb-[140px] flex flex-col items-center justify-center'
+      className='section-padding-x pb-10 lg:pb-[140px] flex flex-col items-center justify-center'
       initial="hidden"
       whileInView="visible"
       viewport={{ once: true, margin: "-100px" }}
       variants={containerVariants}
     >
       <motion.div variants={itemVariants}>
-        <Title48 className='!text-center max-w-[1212px] mb-14'>
+        <Title48 className='!text-center max-w-[1212px] mb-6 lg:mb-14'>
           Get a personalized quote today and take the first step toward a beautiful home.
         </Title48>
       </motion.div>
