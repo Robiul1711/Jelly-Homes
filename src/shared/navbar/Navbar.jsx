@@ -1,19 +1,18 @@
 import React, { useEffect, useState } from "react";
+import { motion, AnimatePresence } from "framer-motion";
 import logo from "@/assets/Images/logo.png";
-// import Button from "@/components/common/Button";
 import { FiMenu, FiX } from "react-icons/fi";
 import { HashLink } from "react-router-hash-link";
 import ButtonCustom from "@/components/Common/ButtonCustom";
+import Modal from "@/components/Common/Modal";
 
 const Navbar = () => {
-  // Navigation links array
   const navLinks = [
     { name: "Home", href: "/#home" },
     { name: "Work", href: "/#work" },
     { name: "About", href: "/#about" },
     { name: "Service", href: "/#service" },
     { name: "Contact Us", href: "/#contact" },
-
   ];
 
   const [scrolled, setScrolled] = useState(false);
@@ -21,87 +20,127 @@ const Navbar = () => {
 
   useEffect(() => {
     const handleScroll = () => {
-      if (window.scrollY > 50) {
-        setScrolled(true);
-      } else {
-        setScrolled(false);
-      }
+      setScrolled(window.scrollY > 50);
     };
-
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
   useEffect(() => {
-    // Toggle body scroll based on mobile menu state
-    if (mobileMenuOpen) {
-      document.body.style.overflow = 'hidden';
-    } else {
-      document.body.style.overflow = '';
-    }
-    
-    // Cleanup function
-    return () => {
-      document.body.style.overflow = '';
-    };
+    document.body.style.overflow = mobileMenuOpen ? 'hidden' : '';
+    return () => { document.body.style.overflow = ''; };
   }, [mobileMenuOpen]);
 
-  const toggleMobileMenu = () => {
-    setMobileMenuOpen(!mobileMenuOpen);
+  const toggleMobileMenu = () => setMobileMenuOpen(!mobileMenuOpen);
+  const closeMobileMenu = () => setMobileMenuOpen(false);
+
+  // Animation variants
+  const navVariants = {
+    hidden: { opacity: 0, y: -20 },
+    visible: { 
+      opacity: 1, 
+      y: 0,
+      transition: { duration: 0.5, ease: "easeOut" }
+    }
   };
 
-  const closeMobileMenu = () => {
-    setMobileMenuOpen(false);
+  const linkVariants = {
+    hidden: { opacity: 0, y: -10 },
+    visible: (i) => ({
+      opacity: 1,
+      y: 0,
+      transition: {
+        delay: 0.1 + i * 0.1,
+        duration: 0.3,
+        ease: "easeOut"
+      }
+    }),
+    hover: { scale: 1.05, originX: 0 }
+  };
+
+  const mobileMenuVariants = {
+    hidden: { x: "-100%" },
+    visible: { 
+      x: 0,
+      transition: { 
+        type: "spring", 
+        stiffness: 300, 
+        damping: 30 
+      }
+    },
+    exit: { 
+      x: "-100%",
+      transition: { 
+        ease: "easeInOut",
+        duration: 0.3 
+      }
+    }
+  };
+
+  const mobileLinkVariants = {
+    hidden: { x: -20, opacity: 0 },
+    visible: (i) => ({
+      x: 0,
+      opacity: 1,
+      transition: {
+        delay: 0.1 + i * 0.1,
+        duration: 0.3
+      }
+    })
   };
 
   return (
     <>
-      <nav
+      <motion.nav
+        initial="hidden"
+        animate="visible"
+        variants={navVariants}
         className={`fixed top-0 left-0 section-padding-x right-0 z-50 w-full transition-all duration-300 ${
           scrolled
-            ? "bg-white shadow-md py-4 "
-            : "bg-transparent  py-4 xs:py-5 sm:py-6"
+            ? "bg-white shadow-md py-4"
+            : "bg-transparent py-4 xs:py-5 sm:py-6"
         }`}
       >
-        <div
-          className={`mx-auto flex justify-between items-center transition-all duration-300 ${
-            scrolled ? "py-0 " : "pt-6"
-          }`}
-        >
+        <div className={`mx-auto flex justify-between items-center transition-all duration-300 ${
+          scrolled ? "py-0" : "pt-6"
+        }`}>
           {/* Logo */}
-          <HashLink
-            to={"#home"}
-            scroll={(el) =>
-              el.scrollIntoView({ behavior: "smooth", block: "start" })
-            }
-            onClick={closeMobileMenu}
-          >
-            <img
-              src={logo}
-              alt="Logo"
-              className="h-8 sm:h-10 md:h-12 lg:h-14"
-            />
-          </HashLink>
+          <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
+            <HashLink
+              to={"#home"}
+              scroll={(el) => el.scrollIntoView({ behavior: "smooth", block: "start" })}
+              onClick={closeMobileMenu}
+            >
+              <img src={logo} alt="Logo" className="h-8 sm:h-10 md:h-12 lg:h-16" />
+            </HashLink>
+          </motion.div>
 
-          {/* Navigation Links - Hidden on small screens, shown on larger ones */}
+          {/* Desktop Navigation */}
           <div className="hidden lg:flex">
             <ul className={`flex space-x-16 py-3.5 px-4 ${scrolled ? "text-black" : "text-white"}`}>
               {navLinks.map((link, index) => (
-                <li
+                <motion.li
                   key={index}
+                  custom={index}
+                  initial="hidden"
+                  animate="visible"
+                  whileHover="hover"
+                  variants={linkVariants}
                   className="relative hover:text-primary text-sm xlg:text-xl cursor-pointer font-semibold group duration-300"
                 >
                   <HashLink
                     to={link.href}
-                    scroll={(el) =>
-                      el.scrollIntoView({ behavior: "smooth", block: "start" })
-                    }
+                    scroll={(el) => el.scrollIntoView({ behavior: "smooth", block: "start" })}
                     className="font-sans"
                   >
                     <a href={link.href}>{link.name}</a>
-                    <span className="absolute left-0 bottom-0 w-0 h-0.5 bg-primary transition-all duration-300 group-hover:w-full"></span>
+                    <motion.span 
+                      className="absolute left-0 bottom-0 w-0 h-0.5 bg-primary"
+                      whileHover={{ width: "100%" }}
+                      transition={{ duration: 0.3 }}
+                    />
                   </HashLink>
-                </li>
+                </motion.li>
               ))}
             </ul>
           </div>
@@ -109,56 +148,70 @@ const Navbar = () => {
           {/* CTA Buttons */}
           <div className="md:flex items-center gap-2 xlg:gap-4">
             <div className="hidden md:flex items-center gap-2 xlg:gap-4">
-              <ButtonCustom className="hidden md:inline-block">Get a Quote</ButtonCustom>
-             
+              <motion.div 
+                whileHover={{ scale: 1.05 }} 
+                whileTap={{ scale: 0.95 }}
+              >
+                <Modal />
+              </motion.div>
             </div>
-            {/* Mobile menu button - shown on small screens */}
-            <button
+            
+            {/* Mobile menu button */}
+            <motion.button
               className="lg:hidden text-gray-700 focus:outline-none"
               onClick={toggleMobileMenu}
               aria-label={mobileMenuOpen ? "Close menu" : "Open menu"}
+              whileHover={{ scale: 1.1 }}
+              whileTap={{ scale: 0.9 }}
             >
               {mobileMenuOpen ? (
                 <FiX className="w-6 h-6 sm:size-8" />
               ) : (
                 <FiMenu className="w-6 h-6 sm:size-8" />
               )}
-            </button>
+            </motion.button>
           </div>
         </div>
-      </nav>
+      </motion.nav>
 
       {/* Mobile Menu */}
-      <div
-        className={`fixed top-0 left-0 w-full h-screen bg-white z-40 pt-20 px-4 transform transition-all duration-300 ease-in-out overflow-y-auto ${
-          mobileMenuOpen ? "translate-x-0" : "-translate-x-full"
-        } lg:hidden`}
-      >
-        <ul className="flex flex-col space-y-2 mt-3">
-          {navLinks.map((link, index) => (
-            <li
-              key={index}
-              className="text-lg font-semibold hover:text-primary transition-colors duration-300"
-            >
-              <HashLink
-                to={link.href}
-                scroll={(el) =>
-                  el.scrollIntoView({ behavior: "smooth", block: "start" })
-                }
-                className="block py-2"
-                onClick={closeMobileMenu}
-              >
-                {link.name}
-              </HashLink>
-            </li>
-          ))}
-        </ul>
+      <AnimatePresence>
+        {mobileMenuOpen && (
+          <motion.div
+            initial="hidden"
+            animate="visible"
+            exit="exit"
+            variants={mobileMenuVariants}
+            className={`fixed top-0 left-0 w-full h-screen bg-white z-40 pt-20 px-4 overflow-y-auto lg:hidden`}
+          >
+            <ul className="flex flex-col space-y-2 mt-3">
+              {navLinks.map((link, index) => (
+                <motion.li
+                  key={index}
+                  custom={index}
+                  initial="hidden"
+                  animate="visible"
+                  variants={mobileLinkVariants}
+                  className="text-lg font-semibold hover:text-primary transition-colors duration-300"
+                >
+                  <HashLink
+                    to={link.href}
+                    scroll={(el) => el.scrollIntoView({ behavior: "smooth", block: "start" })}
+                    className="block py-2"
+                    onClick={closeMobileMenu}
+                  >
+                    {link.name}
+                  </HashLink>
+                </motion.li>
+              ))}
+            </ul>
 
-        <div className="mt-8 flex items-center gap-2">
-          <ButtonCustom className="w-full">Get a Quote</ButtonCustom>
-          
-        </div>
-      </div>
+   
+              <ButtonCustom className="w-full">Get a Quote</ButtonCustom>
+         
+          </motion.div>
+        )}
+      </AnimatePresence>
     </>
   );
 };

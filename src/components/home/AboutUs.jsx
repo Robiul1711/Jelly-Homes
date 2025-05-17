@@ -24,9 +24,13 @@ const AboutUs = () => {
   <img src={absolute} alt="decorative icon" className="w-12 h-12" />
 </motion.div>
 <motion.div
-  initial={{ opacity: 0, y: 40 }}
-  animate={{ opacity: 1, y: 0 }}
-  transition={{ duration: 0.6, ease: "easeOut" }}
+  initial={{ x: -100, opacity: 0 }}
+  whileInView={{ x: 0, opacity: 1 }}
+  viewport={{ once: false, amount: 0.3 }}
+  transition={{
+    x: { type: "spring", stiffness: 60, delay: 0.2 },
+    opacity: { duration: 1, ease: "easeIn", delay: 0.4 },
+  }}
 >
   <Title20 className="max-w-[732px] w-full mb-9 mt-4">
     Lorem ipsum dolor sit amet consectetur. Nunc sed magna adipiscing non.

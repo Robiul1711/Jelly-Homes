@@ -8,7 +8,7 @@ const Banner = () => {
     <div id="home" className='relative overflow-hidden xl:h-screen'>
       {/* Background image with blur effect */}
       <div className='relative w-full h-[450px] sm:h-[600px] lg:h-[600px] xl:h-[1070px]'>
-        <div className='absolute inset-0 bg-black/20 backdrop-blur-sm xl:backdrop-blur-none z-10'></div>
+        <div className='absolute inset-0 bg-black/40 backdrop-blur-sm xl:backdrop-blur-none z-10'></div>
         <img 
           src={bannerLayer} 
           alt="Tutoring banner" 
@@ -22,9 +22,9 @@ const Banner = () => {
           initial={{ y: 50, opacity: 0 }}
           animate={{ y: 0, opacity: 1 }}
           transition={{ duration: 0.8, ease: 'easeOut' }}
-          className='text-[24px] sm:text-[32px] md:text-[40px] xmd:text-[48px] lg:text-[60px] xlg:text-[70px] xl:text-[80px] font-bold font-lexend leading-[150%] text-white'
+          className='text-[24px] sm:text-[32px] md:text-[40px] xmd:text-[48px] lg:text-[60px] xlg:text-[70px] font-bold font-lexend leading-[150%] text-white'
         >
-          Elevate Your <span className='text-primary'>Space with Premium </span>Flooring
+         Color Your World  <span className='text-primary'>with Convenience Subscribe </span>for a Fresh Perspective!
         </motion.h1>
 
         <motion.p
