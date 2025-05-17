@@ -60,10 +60,10 @@ const ClientReview = () => {
   return (
     <div
       id="client"
-      className="w-full h-[700px] flex items-center justify-center bg-cover bg-center bg-no-repeat section-padding-x mb-[140px]"
+      className="w-full h-[700px] xlg:h-[800px] flex items-center justify-center bg-cover bg-center bg-no-repeat section-padding-x mb-10 lg:mb-[140px]"
       style={{ backgroundImage: `url(${clientBanner})` }}
     >
-      <div className="w-full relative">
+      <div className="w-full relative pb-14">
         <Swiper
           modules={[Navigation, Autoplay]}
           navigation={{
@@ -92,7 +92,7 @@ const ClientReview = () => {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.4 }}
                 transition={{ duration: 0.6, ease: 'easeOut' }}
-                className="flex flex-col md:flex-row gap-8 items-center"
+                className="flex flex-col md:flex-row gap-5 lg:gap-8 items-center"
               >
                 <img
                   src={client.image}
@@ -100,7 +100,7 @@ const ClientReview = () => {
                   className="object-cover rounded-[30px]"
                 />
                 <div className="text-white max-w-3xl">
-                  <h2 className="text-[48px] font-bold text-black mb-6">
+                  <h2 className="text-[24px] lg:text-[48px] font-bold text-black mb-3 lg:mb-6">
                     Client review
                   </h2>
                   <h3 className="text-3xl font-bold">{client.name}</h3>

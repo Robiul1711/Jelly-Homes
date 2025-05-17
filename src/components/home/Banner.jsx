@@ -17,7 +17,7 @@ const Banner = () => {
       </div>
 
       {/* Content */}
-      <div className='absolute section-padding-x md:px-0 top-1/2 w-full md:max-w-[1320px] left-1/2 text-center transform -translate-x-1/2 -translate-y-1/2 z-20'>
+      <div className='absolute section-padding-x md:px-0 top-[60%] sm:top-1/2 w-full md:max-w-[1320px] left-1/2 text-center transform -translate-x-1/2 -translate-y-1/2 z-20'>
         <motion.h1
           initial={{ y: 50, opacity: 0 }}
           animate={{ y: 0, opacity: 1 }}

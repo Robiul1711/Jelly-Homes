@@ -54,7 +54,7 @@ const cardVariants = {
 
 const OurService = () => {
   return (
-    <div id="service" className="section-padding-x pb-[150px] w-full">
+    <div id="service" className="section-padding-x pb-16 lg:pb-[150px] w-full">
       {/* Header */}
       <motion.div
         className="flex flex-col items-center"
@@ -84,7 +84,7 @@ const OurService = () => {
             className="flex flex-col relative bg-white p-4 rounded-xl shadow-md"
           >
             {item.dot}
-            <h1 className="text-[32px] font-bold mt-4">{item.title}</h1>
+            <h1 className="text-[24px] lg:text-[32px] font-bold mt-4">{item.title}</h1>
             <Title20 className="max-w-[500px] mt-3">{item.description}</Title20>
             <div className="absolute top-1/2 right-0 -translate-x-1/2 -translate-y-1/2">
               <img src={item.image} alt={item.title} />

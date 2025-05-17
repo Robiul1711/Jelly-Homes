@@ -8,8 +8,8 @@ import absolute from "../../assets/images/absolute.png";
 import {  motion } from "framer-motion";
 const AboutUs = () => {
   return (
-    <div id="about" className="section-padding-x flex py-[150px] flex-col md:flex-row md:items-center justify-between w-full">
-      <div className="w-1/2">
+    <div id="about" className="section-padding-x flex py-10 lg:py-[150px] flex-col gap-20 lg:gap-0 md:flex-row md:items-center justify-between w-full">
+      <div className="lg:w-1/2">
        <motion.div
   initial={{ x: -100, opacity: 0 }}
   whileInView={{ x: 0, opacity: 1 }}
@@ -18,10 +18,10 @@ const AboutUs = () => {
     x: { type: "spring", stiffness: 60, delay: 0.2 },
     opacity: { duration: 1, ease: "easeIn", delay: 0.2 },
   }}
-  className="flex items-center gap-3"
+  className="flex items-center gap-1 lg:gap-3"
 >
   <Title48>About Us</Title48>
-  <img src={absolute} alt="decorative icon" className="w-12 h-12" />
+  <img src={absolute} alt="decorative icon" className="lg:w-12 lg:h-12 size-8" />
 </motion.div>
 <motion.div
   initial={{ x: -100, opacity: 0 }}
@@ -81,7 +81,7 @@ const AboutUs = () => {
           </div>
         </motion.div>
       </div>
-      <div className="w-1/2 ">
+      <div className="lg:w-1/2 ">
         <div className="relative flex justify-end">
           <motion.img
             initial={{ x: 100, opacity: 0 }}
@@ -95,6 +95,7 @@ const AboutUs = () => {
             }}
             src={about2}
             alt=""
+            className="w-[60%] lg:w-[70%] "
           />
           <motion.img
             initial={{ y: 100, opacity: 0 }}
@@ -108,7 +109,7 @@ const AboutUs = () => {
             }}
             src={about1}
             alt=""
-            className="absolute top-[30%] right-[30%] "
+            className="absolute top-[30%] right-[40%] lg:right-[30%] w-[60%] lg:w-[70%]"
           />
         </div>
       </div>

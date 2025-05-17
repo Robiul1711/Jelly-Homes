@@ -24,7 +24,7 @@ const Whychoose = () => {
   return (
     <div
       id="work"
-      className="section-padding-x gap-20 flex py-[150px] flex-col md:flex-row md:items-center justify-between w-full"
+      className="section-padding-x gap-10 lg:gap-20 flex py-20 lg:py-[150px] flex-col md:flex-row md:items-center lg:justify-between w-full"
     >
       {/* Left Image and Video Button */}
       <motion.div
