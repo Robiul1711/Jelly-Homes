@@ -10,7 +10,7 @@ const Footer = () => {
           {/* Logo and Description */}
           <div className="md:max-w-[50%] lg:max-w-[40%]">
             <img src={logo} alt="Company Logo" className="h-10 w-auto mb-5" />
-         <Title20>Bank securely and conveniently from your mobile device & products and solutions can benefit your company.</Title20>
+         <Title20 className="max-w-[512px]">Bank securely and conveniently from your mobile device & products and solutions can benefit your company.</Title20>
          <p className="font-medium md:text-lg text-secondary mt-6 md:mt-10 mb-3">Follow us</p>
             <div className="flex space-x-4 ">
               {[Facebook, Instagram, Linkedin, Youtube, Twitter].map((Icon, index) => (
@@ -63,11 +63,16 @@ const Footer = () => {
               <ul className="mt-3 md:mt-4 space-y-3 md:space-y-4 text-sm md:text-base text-secondary">
                 <li className="flex items-center gap-2 cursor-pointer hover:text-primary">
                   <Mail className="text-primary size-4 md:size-5" />
-                  <span>info@gmail.com</span>
+                  <span>abc12@gmail.com</span>
                 </li>
                 <li className="flex items-center gap-2 cursor-pointer hover:text-primary">
                   <Phone className="text-primary size-4 md:size-5" />
-                  <span>+989 5541 4511</span>
+                  <span>0173934****</span>
+                </li>
+                <li className="flex items-center gap-2 cursor-pointer hover:text-primary">
+                 
+                  <span>901 N Pitt Str., Suite 170 <br />
+Alexandria, VA 22314, USA</span>
                 </li>
               </ul>
             </div>
