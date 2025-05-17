@@ -35,7 +35,6 @@ const Modal = () => {
       }
     );
   };
-
   return (
     <div>
       <Toaster
