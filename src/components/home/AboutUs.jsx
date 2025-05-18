@@ -65,10 +65,10 @@ const AboutUs = () => {
   }}
   className="max-w-4xl mx-auto flex mt-8 divide-x divide-[#F4E4C8]"
 >
-  <div className="flex space-x-10">
+  <div className="flex items-center gap-4 sm:space-x-10">
     {/* Happy customer */}
     <div>
-      <h2 className="text-[40px] font-bold">
+      <h2 className="sm:text-[40px] text-xl font-bold">
         <CountUp
           end={15000}
           duration={2}
@@ -78,14 +78,14 @@ const AboutUs = () => {
           scrollSpyOnce
         />
       </h2>
-      <p>Happy customer</p>
+      <p className="text-sm sm:text-base">Happy customer</p>
     </div>
 
-    <span className="w-[2px] h-12 bg-[#F4E4C8] hidden md:block"></span>
+    <span className="w-[2px] h-12 bg-[#F4E4C8] "></span>
 
     {/* Completed work */}
     <div>
-      <h2 className="text-[40px] font-bold">
+      <h2 className="sm:text-[40px] text-xl font-bold">
         <CountUp
           end={1000}
           duration={2}
@@ -95,14 +95,14 @@ const AboutUs = () => {
           scrollSpyOnce
         />
       </h2>
-      <p>Completed work</p>
+      <p className="text-sm sm:text-base">Completed work</p>
     </div>
 
-    <span className="w-[2px] h-12 bg-[#F4E4C8] hidden md:block"></span>
+    <span className="w-[2px] h-12 bg-[#F4E4C8] "></span>
 
     {/* Review */}
     <div>
-      <h2 className="text-[40px] font-bold">
+      <h2 className="sm:text-[40px] text-xl font-bold">
         <CountUp
           end={10000}
           duration={2}
@@ -112,7 +112,7 @@ const AboutUs = () => {
           scrollSpyOnce
         />
       </h2>
-      <p>Review</p>
+      <p className="text-sm sm:text-base">Review</p>
     </div>
   </div>
 </motion.div>
