@@ -205,7 +205,7 @@ const Navbar = () => {
               {mobileMenuOpen ? (
                 <FiX className="w-6 h-6 sm:size-8" />
               ) : (
-                <FiMenu className="w-6 h-6 sm:size-8" />
+                <FiMenu className={`w-6 h-6 sm:size-8 ${scrolled ? "text-black" : "text-white"}`} />
               )}
             </motion.button>
           </div>
@@ -253,8 +253,8 @@ const Navbar = () => {
                 </motion.li>
               ))}
             </ul>
-
-            <ButtonCustom className="w-full mt-6">Get a Quote</ButtonCustom>
+<Modal />
+            {/* <ButtonCustom className="w-full mt-6">Get a Quote</ButtonCustom> */}
           </motion.div>
         )}
       </AnimatePresence>

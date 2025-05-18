@@ -2,6 +2,7 @@ import React from 'react'
 import Title48 from '../Common/Title48'
 import ButtonCustom from '../Common/ButtonCustom'
 import { motion } from 'framer-motion'
+import Modal from '../Common/Modal'
 
 const Personalized = () => {
   // Animation variants
@@ -69,7 +70,8 @@ const Personalized = () => {
         whileHover="hover"
         whileTap="tap"
       >
-        <ButtonCustom>Start Your Quote</ButtonCustom>
+        {/* <ButtonCustom>Start Your Quote</ButtonCustom> */}
+        <Modal  />  
       </motion.div>
     </motion.div>
   )
