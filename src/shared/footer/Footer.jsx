@@ -42,7 +42,7 @@ const Footer = () => {
           </div>
 
           {/* Links Grid */}
-          <div className="grid grid-cols-1 xs:grid-cols-3 gap-6 md:gap-8 lg:gap-12 mt-6 md:mt-0">
+          <div className="grid grid-cols-1 xxs:grid-cols-3 gap-6 md:gap-8 lg:gap-12 mt-6 md:mt-0">
             {/* Quick Links */}
             <div>
               <h2 className="text-base md:text-lg font-semibold border-b text-white pb-2">
@@ -101,7 +101,7 @@ const Footer = () => {
           </div>
         </div>
 
-        <div className="flex flex-col md:flex-row pt-5 border-t justify-between w-full gap-8 mt-10 md:gap-0">
+        <div className="flex flex-col md:flex-row pt-5 border-t justify-between w-full xxs:gap-8 gap-2 mt-5 sm:mt-10 md:gap-0">
           <Title20>Copyright © 2023 All rights reserved</Title20>
           <Title20>Teams & condition | privacy policy</Title20>
         </div>

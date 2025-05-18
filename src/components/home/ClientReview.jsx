@@ -60,10 +60,10 @@ const ClientReview = () => {
   return (
     <div
       id="client"
-      className="w-full h-[700px] xlg:h-[800px] flex items-center justify-center bg-cover bg-center bg-no-repeat section-padding-x mb-10 lg:mb-[140px]"
+      className="w-full h-[550px] sm:h-[700px] xlg:h-[800px] flex items-center justify-center bg-cover bg-center bg-no-repeat section-padding-x mb-10 lg:mb-[140px]"
       style={{ backgroundImage: `url(${clientBanner})` }}
     >
-      <div className="w-full relative pb-14">
+      <div className="w-full relative pb-14 ">
         <Swiper
           modules={[Navigation, Autoplay]}
           navigation={{
@@ -97,7 +97,7 @@ const ClientReview = () => {
                 <img
                   src={client.image}
                   alt={client.name}
-                  className="object-cover rounded-[30px]"
+                  className="object-cover rounded-[30px] h-[250px] md:h-auto "
                 />
                 <div className="text-white max-w-3xl">
                   <h2 className="text-[24px] lg:text-[48px] font-bold text-black mb-3 lg:mb-6">
@@ -118,7 +118,7 @@ const ClientReview = () => {
         </Swiper>
 
         {/* Navigation Buttons */}
-        <div className="absolute bottom-0 right-0 flex gap-4 z-10">
+        <div className="absolute bottom-0 right-0  flex gap-4 z-10">
           <button
             ref={prevRef}
             disabled={isBeginning}
