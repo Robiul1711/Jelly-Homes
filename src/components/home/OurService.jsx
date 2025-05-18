@@ -86,8 +86,8 @@ const OurService = () => {
             {item.dot}
             <h1 className="text-[24px] lg:text-[32px] font-bold mt-4">{item.title}</h1>
             <Title20 className="max-w-[500px] mt-3">{item.description}</Title20>
-            <div className="absolute top-1/2 right-0 -translate-x-1/2 -translate-y-1/2">
-              <img src={item.image} alt={item.title} />
+            <div className="absolute top-1/2 right-4 -translate-y-1/2">
+              <img src={item.image} alt={item.title}  />
             </div>
           </motion.div>
         ))}
