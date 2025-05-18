@@ -37,10 +37,7 @@ const Modal = () => {
   };
   return (
     <div>
-      <Toaster
-        position="top-center"
-        reverseOrder={false}
-      />
+  
       <Dialog open={isOpen} onOpenChange={setIsOpen}>
         <DialogTrigger>
           <ButtonCustom>Get a Quote</ButtonCustom>
