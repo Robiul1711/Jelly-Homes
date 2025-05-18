@@ -18,16 +18,16 @@ const Modal = () => {
     e.preventDefault();
 
     emailjs.sendForm(
-      'service_sulyd1r',        // Your EmailJS service ID
-      'template_a8nb66s',       // Your template ID
-      form.current,             // The form reference
-      'kl94SiDjjE3sD1t3Z'       // Your public API key
+      'service_sulyd1r',       
+      'template_a8nb66s',      
+      form.current,         
+      'kl94SiDjjE3sD1t3Z'   
     ).then(
       (response) => {
         console.log('SUCCESS!', response.status, response.text);
         toast.success('Quote request submitted successfully!');
         form.current.reset();
-        setIsOpen(false); // Close the dialog on success
+        setIsOpen(false); 
       },
       (err) => {
         console.error('FAILED...', err);
@@ -49,16 +49,16 @@ const Modal = () => {
           <DialogHeader>
             <DialogDescription>
               <div className="flex items-center justify-center px-4">
-                <div className="bg-white max-w-3xl w-full py-4">
-                  <h1 className="text-3xl font-bold text-gray-800 mb-6 text-center">Get a Quote</h1>
-                  <p className="text-gray-600 text-center mb-10">
+                <div className="bg-white max-w-3xl w-full sm:py-4">
+                  <h1 className="text-3xl font-bold text-gray-800 sm:mb-6 text-center">Get a Quote</h1>
+                  <p className="text-gray-600 sm:text-center mb-5 sm:mb-10">
                     Fill in the details below and we'll get back to you with a custom quote tailored to your needs.
                   </p>
 
-                       <form ref={form} onSubmit={sendEmail} className="space-y-6">
+                       <form ref={form} onSubmit={sendEmail} className="space-y-2 sm:space-y-6">
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                       <div>
-                        <label className="block text-sm font-medium text-gray-700 mb-1">Full Name</label>
+                        <label className="block text-sm font-medium text-gray-700 sm:mb-1">Full Name</label>
                         <input
                           type="text"
                           name='name'
@@ -68,7 +68,7 @@ const Modal = () => {
                         />
                       </div>
                       <div>
-                        <label className="block text-sm font-medium text-gray-700 mb-1">Email Address</label>
+                        <label className="block text-sm font-medium text-gray-700 sm:mb-1">Email Address</label>
                         <input
                           type="email"
                           name='email'
@@ -78,7 +78,7 @@ const Modal = () => {
                         />
                       </div>
                       <div>
-                        <label className="block text-sm font-medium text-gray-700 mb-1">Phone Number</label>
+                        <label className="block text-sm font-medium text-gray-700 sm:mb-1">Phone Number</label>
                         <input
                           type="tel"
                           name='phone'
@@ -87,7 +87,7 @@ const Modal = () => {
                         />
                       </div>
                       <div>
-                        <label className="block text-sm font-medium text-gray-700 mb-1">Company (Optional)</label>
+                        <label className="block text-sm font-medium text-gray-700 sm:mb-1">Company (Optional)</label>
                         <input
                           type="text"
                           name='company'
@@ -98,7 +98,7 @@ const Modal = () => {
                     </div>
 
                     <div>
-                      <label className="block text-sm font-medium text-gray-700 mb-1">Project Description</label>
+                      <label className="block text-sm font-medium text-gray-700 sm:mb-1">Project Description</label>
                       <textarea
                         name='description'
                         rows="5"
@@ -107,7 +107,7 @@ const Modal = () => {
                       ></textarea>
                     </div>
 
-                    <div className="pt-4">
+                    <div className="pt-4 text-center">
                       <ButtonCustom className="w-full text-center">
                         Submit Quote Request
                       </ButtonCustom>

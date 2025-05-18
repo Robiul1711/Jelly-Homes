@@ -6,6 +6,8 @@ import Title20 from "../Common/Title20";
 import ButtonCustom from "../Common/ButtonCustom";
 import absolute from "../../assets/images/absolute.png";
 import {  motion } from "framer-motion";
+import Modal from "../Common/Modal";
+import CountUp from "react-countup";
 const AboutUs = () => {
   return (
     <div id="about" className="section-padding-x flex py-10 lg:py-[150px] flex-col gap-20 lg:gap-0 md:flex-row md:items-center justify-between w-full">
@@ -47,39 +49,74 @@ const AboutUs = () => {
   animate={{ opacity: 1, scale: 1 }}
   transition={{ delay: 0.3, duration: 0.5, ease: "easeOut" }}
 >
-  <ButtonCustom>Get a Quote</ButtonCustom>
+  {/* <ButtonCustom>Get a Quote</ButtonCustom> */}
+  <Modal />
 </motion.div>
 
+<motion.div
+  initial={{ x: -100, opacity: 0 }}
+  whileInView={{ x: 0, opacity: 1 }}
+  viewport={{ once: true }}
+  transition={{
+    delay: 0.2,
+    x: { type: "spring", stiffness: 60 },
+    opacity: { duration: 0.6 },
+    ease: "easeIn",
+  }}
+  className="max-w-4xl mx-auto flex mt-8 divide-x divide-[#F4E4C8]"
+>
+  <div className="flex space-x-10">
+    {/* Happy customer */}
+    <div>
+      <h2 className="text-[40px] font-bold">
+        <CountUp
+          end={15000}
+          duration={2}
+          suffix="+"
+          enableScrollSpy
+          scrollSpyDelay={800}
+          scrollSpyOnce
+        />
+      </h2>
+      <p>Happy customer</p>
+    </div>
 
-        <motion.div initial={{x:-100 ,opacity:0}} whileInView={{x:0,opacity:1}} viewport={{once:false}} transition={{delay:0.2, x:{type:"spring",stiffness:60},opacity:{duration:0.6},ease:"easeIn"}}  className="max-w-4xl mx-auto flex mt-8  divide-x divide-[#F4E4C8]">
-          {/* Stat 1 */}
-          <div className="px-6">
-            <h3 className="text-2xl md:text-5xl font-bold text-[#2B2B2B]">
-              15k+
-            </h3>
-            <p className="text-[#767676] text-sm md:text-base mt-4">
-              Happy customer
-            </p>
-          </div>
+    <span className="w-[2px] h-12 bg-[#F4E4C8] hidden md:block"></span>
 
-          {/* Stat 2 */}
-          <div className="px-6">
-            <h3 className="text-2xl md:text-5xl font-bold text-[#2B2B2B]">
-              1k+
-            </h3>
-            <p className="text-[#767676] text-sm md:text-base mt-4">
-              Completed work
-            </p>
-          </div>
+    {/* Completed work */}
+    <div>
+      <h2 className="text-[40px] font-bold">
+        <CountUp
+          end={1000}
+          duration={2}
+          suffix="+"
+          enableScrollSpy
+          scrollSpyDelay={800}
+          scrollSpyOnce
+        />
+      </h2>
+      <p>Completed work</p>
+    </div>
 
-          {/* Stat 3 */}
-          <div className="px-6">
-            <h3 className="text-2xl md:text-5xl font-bold text-[#2B2B2B]">
-              10k+
-            </h3>
-            <p className="text-[#767676] text-sm md:text-base mt-4">Review</p>
-          </div>
-        </motion.div>
+    <span className="w-[2px] h-12 bg-[#F4E4C8] hidden md:block"></span>
+
+    {/* Review */}
+    <div>
+      <h2 className="text-[40px] font-bold">
+        <CountUp
+          end={10000}
+          duration={2}
+          suffix="+"
+          enableScrollSpy
+          scrollSpyDelay={800}
+          scrollSpyOnce
+        />
+      </h2>
+      <p>Review</p>
+    </div>
+  </div>
+</motion.div>
+
       </div>
       <div className="lg:w-1/2 ">
         <div className="relative flex justify-end">

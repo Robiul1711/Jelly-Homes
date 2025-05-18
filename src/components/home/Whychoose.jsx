@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useState } from "react";
 import Title20 from "../Common/Title20";
 import Title48 from "../Common/Title48";
 import whyChoose from "../../assets/images/whyChoose.png";
@@ -21,24 +21,33 @@ const itemVariants = {
 };
 
 const Whychoose = () => {
+  const [playVideo, setPlayVideo] = useState(false);
+
   return (
     <div
       id="work"
       className="section-padding-x gap-10 lg:gap-20 flex py-20 lg:py-[150px] flex-col md:flex-row md:items-center lg:justify-between w-full"
     >
       {/* Left Image and Video Button */}
-      <motion.div
-        initial={{ x: -100, opacity: 0 }}
-        whileInView={{ x: 0, opacity: 1 }}
-        viewport={{ once: true, amount: 0.3 }}
-        transition={{ type: "spring", stiffness: 60, delay: 0.2 }}
-        className="w-full md:w-1/2 relative"
-      >
-        <img src={whyChoose} alt="Why Choose Us" />
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">
-          <VideoButton />
-        </div>
-      </motion.div>
+ <motion.div
+  initial={{ x: -100, opacity: 0 }}
+  whileInView={{ x: 0, opacity: 1 }}
+  viewport={{ once: true, amount: 0.3 }}
+  transition={{ type: "spring", stiffness: 60, delay: 0.2 }}
+  className="w-full md:w-1/2 relative aspect-video"
+>
+  {playVideo ? (
+    <iframe className="w-full h-full rounded-xl" src="https://www.youtube.com/embed/VsqZQWP2HBU?si=qSRyqevwZQfEynKy" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  ) : (
+    <>
+      <img src={whyChoose} alt="Why Choose Us" className="w-full h-full object-cover rounded-xl" />
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">
+        <VideoButton onClick={() => setPlayVideo(true)} />
+      </div>
+    </>
+  )}
+</motion.div>
+
 
       {/* Right Content */}
       <motion.div

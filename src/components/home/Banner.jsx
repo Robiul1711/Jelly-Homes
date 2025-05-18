@@ -2,6 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import bannerLayer from "@/assets/images/banner.png";
 import ButtonCustom from '../Common/ButtonCustom';
+import Modal from '../Common/Modal';
 
 const Banner = () => {
   return (
@@ -41,7 +42,7 @@ const Banner = () => {
           animate={{ scale: 1, opacity: 1 }}
           transition={{ delay: 0.6, duration: 0.5 }}
         >
-          <ButtonCustom className='mx-auto'>Get a Quote</ButtonCustom>
+         <Modal />
         </motion.div>
       </div>
 
