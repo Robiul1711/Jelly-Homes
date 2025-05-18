@@ -5,7 +5,7 @@ import whyChoose from "../../assets/images/whyChoose.png";
 import absolute from "../../assets/images/absolute.png";
 import VideoButton from "../Common/VideoButton";
 import { motion } from "framer-motion";
-
+import video from "../../assets/video/video.mp4";
 const containerVariants = {
   hidden: {},
   show: {
@@ -37,7 +37,7 @@ const Whychoose = () => {
   className="w-full md:w-1/2 relative aspect-video"
 >
   {playVideo ? (
-    <iframe className="w-full h-full rounded-xl" src="https://www.youtube.com/embed/VsqZQWP2HBU?si=qSRyqevwZQfEynKy" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+   <video src={video} controls className="w-full h-full object-cover rounded-xl cursor-pointer"></video>
   ) : (
     <>
       <img src={whyChoose} alt="Why Choose Us" className="w-full h-full object-cover rounded-xl" />
