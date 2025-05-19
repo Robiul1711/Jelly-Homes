@@ -100,7 +100,7 @@ const Navbar = () => {
         className={`fixed top-0 left-0 section-padding-x right-0 z-50 w-full transition-all duration-300 ${
           scrolled
             ? "bg-white shadow-md py-4"
-            : "bg-transparent py-4 xs:py-5 sm:py-6"
+            : "bg-transparent py-1 sm:py-0"
         }`}
       >
         <div
@@ -123,7 +123,7 @@ const Navbar = () => {
               <img
                 src={logo}
                 alt="Logo"
-                className="h-8 sm:h-10 md:h-12 lg:h-16"
+                className="h-10 md:h-12 lg:h-20"
               />
             </HashLink>
           </motion.div>
