@@ -17,7 +17,7 @@ const Footer = () => {
         <div className="flex flex-col md:flex-row justify-between w-full gap-8 md:gap-0">
           {/* Logo and Description */}
           <div className="md:max-w-[50%] lg:max-w-[40%]">
-            <img src={logo} alt="Company Logo" className="h-10 w-auto mb-5" />
+            <img src={logo} alt="Company Logo" className="h-16 w-auto mb-5" />
             <Title20 className="max-w-[512px]">
               Bank securely and conveniently from your mobile device & products
               and solutions can benefit your company.
