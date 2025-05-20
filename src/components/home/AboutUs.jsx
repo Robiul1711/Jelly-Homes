@@ -3,14 +3,14 @@ import about1 from "../../assets/images/about1.png";
 import about2 from "../../assets/images/about2.png";
 import Title48 from "../Common/Title48";
 import Title20 from "../Common/Title20";
-import ButtonCustom from "../Common/ButtonCustom";
+
 import absolute from "../../assets/images/absolute.png";
 import {  motion } from "framer-motion";
 import Modal from "../Common/Modal";
 import CountUp from "react-countup";
 const AboutUs = () => {
   return (
-    <div id="about" className="section-padding-x flex pt-10 lg:pt-[150px] flex-col gap-20 lg:gap-0 md:flex-row   justify-between w-full">
+    <div id="about" className="section-padding-x flex pt-10 lg:pt-[150px] flex-col md:gap-16 lg:gap-0 md:flex-row   justify-between w-full">
       <div className="lg:w-1/2">
        <motion.div
   initial={{ x: -100, opacity: 0 }}

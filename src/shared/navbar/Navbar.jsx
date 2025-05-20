@@ -123,7 +123,7 @@ const Navbar = () => {
               <img
                 src={logo}
                 alt="Logo"
-                className="h-12 md:h-[70px] xl:h-20"
+                className="h-12 md:h-[75px] xl:h-20"
               />
             </HashLink>
           </motion.div>
@@ -222,7 +222,7 @@ const Navbar = () => {
             variants={mobileMenuVariants}
             className={`fixed top-0 left-0 w-full h-screen bg-white z-40 pt-20 px-4 overflow-y-auto lg:hidden`}
           >
-            <ul className="flex flex-col space-y-2 mt-3">
+            <ul className="flex flex-col space-y-2 mt-3 mb-3">
               {navLinks.map((link, index) => (
                 <motion.li
                   key={index}
