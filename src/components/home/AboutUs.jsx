@@ -10,7 +10,7 @@ import Modal from "../Common/Modal";
 import CountUp from "react-countup";
 const AboutUs = () => {
   return (
-    <div id="about" className="section-padding-x flex py-10 lg:py-[150px] flex-col gap-20 lg:gap-0 md:flex-row md:items-center justify-between w-full">
+    <div id="about" className="section-padding-x flex py-10 lg:py-[150px] flex-col gap-20 lg:gap-0 md:flex-row   justify-between w-full">
       <div className="lg:w-1/2">
        <motion.div
   initial={{ x: -100, opacity: 0 }}
@@ -28,19 +28,19 @@ const AboutUs = () => {
 <motion.div
   initial={{ x: -100, opacity: 0 }}
   whileInView={{ x: 0, opacity: 1 }}
-  viewport={{ once: false, amount: 0.3 }}
+  // viewport={{ once: false, amount: 0.3 }}
   transition={{
     x: { type: "spring", stiffness: 60, delay: 0.2 },
     opacity: { duration: 1, ease: "easeIn", delay: 0.4 },
   }}
 >
   <Title20 className="max-w-[732px] w-full mb-9 mt-4">
-    Lorem ipsum dolor sit amet consectetur. Nunc sed magna adipiscing non.
-    Ipsum auctor amet maecenas auctor. Risus id ac lectus id sapien urna
-    eu cras. Pharetra tempus nec a morbi. Fames sollicitudin aliquam
-    elementum erat leo. Ipsum ut bibendum odio nec. Quam varius mauris
-    massa pharetra velit. Enim arcu quis nisl platea integer. Tortor
-    fermentum id consequat amet odio sodales morbi mi.
+  Welcome to Insurance Painters, your premier subscription-based interior home painting service. At Insurance Painters, we believe that a beautifully painted home is the foundation of a warm and inviting atmosphere. Our mission is to transform your living spaces with high-quality, professional painting services tailored to your unique style and preferences.
+  <br /><br />
+  Founded by a team of passionate professionals, we understand the importance of maintaining a fresh and vibrant home environment. Our subscription model allows you to enjoy the benefits of regular updates and touch-ups without the hassle of scheduling each time. With flexible plans to suit any lifestyle, we ensure your home looks its best all year round.
+  <br /><br />
+  What sets us apart is our commitment to exceptional customer service and meticulous attention to detail. From the moment you sign up, our dedicated team works closely with you to understand your vision and bring it to life. We use only top-grade materials and eco-friendly paints, ensuring a beautiful finish that is safe for your family and the environment.
+  <br /><br />Join the Insurance Painters family today and let us help you create a home that reflects your personality and style. Experience the convenience of effortless interior painting and enjoy a space that you’ll love coming home to.
   </Title20>
 </motion.div>
 
@@ -118,7 +118,7 @@ const AboutUs = () => {
 </motion.div>
 
       </div>
-      <div className="lg:w-1/2 ">
+      <div className="lg:w-1/2 mt-20 ">
         <div className="relative flex justify-end">
           <motion.img
             initial={{ x: 100, opacity: 0 }}
@@ -146,7 +146,7 @@ const AboutUs = () => {
             }}
             src={about1}
             alt=""
-            className="absolute top-[30%] right-[40%] lg:right-[30%] w-[60%] lg:w-[70%]"
+            className="absolute top-[30%] right-[40%] lg:right-[20%] w-[60%] lg:w-[70%]"
           />
         </div>
       </div>
