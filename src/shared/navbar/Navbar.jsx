@@ -99,13 +99,13 @@ const Navbar = () => {
         variants={navVariants}
         className={`fixed top-0 left-0 section-padding-x right-0 z-50 w-full transition-all duration-300 ${
           scrolled
-            ? "bg-white shadow-md py-4"
+            ? "bg-white shadow-md py-2"
             : "bg-transparent py-1 sm:py-0"
         }`}
       >
         <div
           className={`mx-auto flex justify-between items-center transition-all duration-300 ${
-            scrolled ? "py-0" : "pt-6"
+            scrolled ? "py-0" : "pt-2"
           }`}
         >
           {/* Logo */}
@@ -123,7 +123,7 @@ const Navbar = () => {
               <img
                 src={logo}
                 alt="Logo"
-                className="h-10 md:h-12 lg:h-20"
+                className="h-12 md:h-[70px] xl:h-20"
               />
             </HashLink>
           </motion.div>
@@ -131,7 +131,7 @@ const Navbar = () => {
           {/* Desktop Navigation */}
           <div className="hidden lg:flex">
             <ul
-              className={`flex space-x-16 py-3.5 px-4 ${
+              className={`flex space-x-12 py-3.5 px-4 ${
                 scrolled ? "text-black" : "text-white"
               }`}
             >
