@@ -10,7 +10,7 @@ import Modal from "../Common/Modal";
 import CountUp from "react-countup";
 const AboutUs = () => {
   return (
-    <div id="about" className="section-padding-x flex py-10 lg:py-[150px] flex-col gap-20 lg:gap-0 md:flex-row   justify-between w-full">
+    <div id="about" className="section-padding-x flex pt-10 lg:pt-[150px] flex-col gap-20 lg:gap-0 md:flex-row   justify-between w-full">
       <div className="lg:w-1/2">
        <motion.div
   initial={{ x: -100, opacity: 0 }}
