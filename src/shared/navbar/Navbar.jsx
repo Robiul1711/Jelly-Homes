@@ -123,7 +123,7 @@ const Navbar = () => {
               <img
                 src={logo}
                 alt="Logo"
-                className="h-12 md:h-[75px] xl:h-20"
+                className="h-12 md:h-[75px] xl:h-[85px] "
               />
             </HashLink>
           </motion.div>
