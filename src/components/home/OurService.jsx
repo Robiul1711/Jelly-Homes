@@ -12,7 +12,7 @@ const data = [
     id: 1,
     title: 'Measure Your Space',
     description:
-      'Lorem ipsum dolor sit amet consectetur. Aliquam viverra libero egestas fusce quisque. Egestas nunc vitae lobortis neque semper tellus vulputate in a. Et placerat sed quisque metus nunc dui magna sit pretium. Quis eu netus non sagittis augue.',
+      'Accurate measurements are essential for determining the right amount of paint needed and ensuring an accurate quote. Follow our easy guide to measure your room’s dimensions.',
     dot: <DotIcon />,
     image: img1,
   },
@@ -20,7 +20,7 @@ const data = [
     id: 2,
     title: 'Customize Your Quote',
     description:
-      'Lorem ipsum dolor sit amet consectetur. Aliquam viverra libero egestas fusce quisque. Egestas nunc vitae lobortis neque semper tellus vulputate in a. Et placerat sed quisque metus nunc dui magna sit pretium. Quis eu netus non sagittis augue.',
+      'Once you have measured your space, it’s time to personalize your painting project with our flexible packages:- Basic Package: Priced per square foot for walls only, this package includes minimal wall preparation and is ideal for refreshing your interior while keeping costs down.- Basic Plus Package: For homes with higher ceilings and the addition of trim and doors, this package provides a comprehensive painting solution for your entire interior, allowing for a more polished finish.',
     dot: <DotIcon />,
     image: img2,
   },
@@ -28,7 +28,7 @@ const data = [
     id: 3,
     title: 'Get Professional Installation',
     description:
-      'Lorem ipsum dolor sit amet consectetur. Aliquam viverra libero egestas fusce quisque. Egestas nunc vitae lobortis neque semper tellus vulputate in a. Et placerat sed quisque metus nunc dui magna sit pretium. Quis eu netus non sagittis augue.',
+      'Lorem ipsum dolor sit amet consectetur. Aliquam viverra libero egestas fusce quisque. Egestas nunc vitae lobortis neque semper tellus vulputate in a. Etplacerat sed quisque metus nunc dui magna sit pretium. Quis eu netus non sagittis augue.',
     dot: <DotIcon />,
     image: img3,
   },
@@ -65,7 +65,7 @@ const OurService = () => {
       >
         <Title48>Our Services</Title48>
         <Title20 className="max-w-[1200px] text-center mt-4">
-          Lorem ipsum dolor sit amet consectetur. Nunc sed magna adipiscing non. Ipsum auctor amet maecenas auctor. Risus id ac lectus id sapien urna eu cras. Pharetra tempus nec a morbi. Fames sollicitudin aliquam elementum erat leo. Ipsum ut bibendum odio nec.
+        Our ServicesAt Insurance Painters, we offer a comprehensive range of interior painting services designed to transform your home into a stunning reflection of your style. Our team of skilled professionals is dedicated to providing high-quality workmanship and exceptional customer service
         </Title20>
       </motion.div>
 
