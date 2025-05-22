@@ -19,14 +19,14 @@ const Banner = () => {
 
       {/* Content */}
       <div className='absolute section-padding-x md:px-0 top-[60%] sm:top-1/2 w-full md:max-w-[1320px] left-1/2 text-center transform -translate-x-1/2 -translate-y-1/2 z-20'>
-      {/* <motion.p initial={{ y: 50, opacity: 0 }} animate={{ y: 0, opacity: 1 }} transition={{ duration: 0.8, ease: 'easeOut' }} className='text-[24px] text-sm sm:text-xl  md:text-[24px] leading-[150%] text-white'>  <span className=''> </span></motion.p> */}
+      <motion.p initial={{ y: 50, opacity: 0 }} animate={{ y: 0, opacity: 1 }} transition={{ duration: 0.8, ease: 'easeOut' }} className='text-[24px] text-primary sm:text-[30px] mb-5 md:mb-10   md:text-[34px] lg:text-[62px] font-bold font-lexend leading-[150%] '>INSURANCE PAINTERS INC  <span className=''> </span></motion.p>
         <motion.h1
           initial={{ y: 50, opacity: 0 }}
           animate={{ y: 0, opacity: 1 }}
           transition={{ duration: 0.8, ease: 'easeOut' }}
-          className='text-[24px] sm:text-[32px] md:text-[40px] xmd:text-[48px] lg:text-[60px] font-bold font-lexend leading-[130%] text-white'
+          className='text-[18px] sm:text-[22px] md:text-[26px] lg:text-[40px]  font-bold font-lexend leading-[130%] text-white'
         >
-          Color Your World<span className='text-primary'> with Convenience Subscribe </span>for a Fresh Perspective!
+          Color Your World with Convenience Subscribe for a Fresh Perspective!
         
         </motion.h1>
 
