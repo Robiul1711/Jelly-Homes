@@ -78,7 +78,7 @@ const AboutUs = () => {
           scrollSpyOnce
         />
       </h2>
-      <p className="text-sm sm:text-base">Happy customer</p>
+      <p className="text-sm sm:text-base mt-2" >Happy customer</p>
     </div>
 
     <span className="w-[2px] h-12 bg-[#F4E4C8] "></span>
@@ -95,7 +95,7 @@ const AboutUs = () => {
           scrollSpyOnce
         />
       </h2>
-      <p className="text-sm sm:text-base">Completed work</p>
+      <p className="text-sm sm:text-base mt-2">Completed work</p>
     </div>
 
     <span className="w-[2px] h-12 bg-[#F4E4C8] "></span>
@@ -112,7 +112,7 @@ const AboutUs = () => {
           scrollSpyOnce
         />
       </h2>
-      <p className="text-sm sm:text-base">Review</p>
+      <p className="text-sm sm:text-base mt-2">Review</p>
     </div>
   </div>
 </motion.div>

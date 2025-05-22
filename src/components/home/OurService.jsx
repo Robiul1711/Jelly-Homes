@@ -20,7 +20,7 @@ const data = [
     id: 2,
     title: 'Customize Your Quote',
     description:
-      'Once you have measured your space, it’s time to personalize your painting project with our flexible packages:- Basic Package: Priced per square foot for walls only, this package includes minimal wall preparation and is ideal for refreshing your interior while keeping costs down.- Basic Plus Package: For homes with higher ceilings and the addition of trim and doors, this package provides a comprehensive painting solution for your entire interior, allowing for a more polished finish.',
+      'Once you have measured your space, it’s time to personalize your painting project with our flexible packages.',
     dot: <DotIcon />,
     image: img2,
   },
@@ -28,7 +28,7 @@ const data = [
     id: 3,
     title: 'Get Professional Installation',
     description:
-      'Lorem ipsum dolor sit amet consectetur. Aliquam viverra libero egestas fusce quisque. Egestas nunc vitae lobortis neque semper tellus vulputate in a. Etplacerat sed quisque metus nunc dui magna sit pretium. Quis eu netus non sagittis augue.',
+      "With your space measured and your quote customized, it's time to enjoy professional installation. Our skilled painters will handle all the details, ensuring a flawless finish.",  
     dot: <DotIcon />,
     image: img3,
   },
