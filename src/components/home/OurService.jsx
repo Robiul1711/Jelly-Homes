@@ -35,9 +35,9 @@ const data = [
     description:
      "With your space measured and your quote customized, it's time to enjoy professional installation",
       list: [
-        ' Expert Painters: Our skilled team of painters brings years of experience, ensuring meticulous application and attention to detail during every project.',
-        ' Efficient Process: We work efficiently to minimize disruption in your home while delivering outstanding results.',
-        ' Satisfaction Guarantee: We stand by our work, ensuring you are completely satisfied with the final look of your freshly painted walls, trim, and doors.',
+        'Expert Painters: Our skilled team of painters brings years of experience, ensuring meticulous application and attention to detail during every project.',
+        'Efficient Process: We work efficiently to minimize disruption in your home while delivering outstanding results.',
+        'Satisfaction Guarantee: We stand by our work, ensuring you are completely satisfied with the final look of your freshly painted walls, trim, and doors.',
       ],
     dot: <DotIcon />,
     image: img3,
