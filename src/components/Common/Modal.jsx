@@ -90,7 +90,7 @@ const Modal = () => {
                         <label className="block text-sm font-medium text-gray-700 sm:mb-1">Total square foot of rooms requiring paint</label>
                         <input
                           type="text"
-                          name='company'
+                          name='total-square-foot-of-rooms-requiring-paint'
                           placeholder="Total square foot of rooms requiring paint
 "
                           className="w-full border border-gray-300 rounded-md px-4 py-2 focus:ring-2 focus:ring-primary focus:outline-none"
