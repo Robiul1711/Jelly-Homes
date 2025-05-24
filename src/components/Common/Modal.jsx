@@ -54,7 +54,7 @@ const Modal = () => {
 
                        <form ref={form} onSubmit={sendEmail} className="space-y-2 sm:space-y-6">
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                      <div>
+                      <div className=' flex flex-col gap-2 items-start '>
                         <label className="block text-sm font-medium text-gray-700 sm:mb-1">Full Name</label>
                         <input
                           type="text"
@@ -64,7 +64,7 @@ const Modal = () => {
                           className="w-full border border-gray-300 rounded-md px-4 py-2 focus:ring-2 focus:ring-primary focus:outline-none"
                         />
                       </div>
-                      <div>
+                      <div className=' flex flex-col gap-2 items-start '>
                         <label className="block text-sm font-medium text-gray-700 sm:mb-1">Email Address</label>
                         <input
                           type="email"
@@ -74,7 +74,10 @@ const Modal = () => {
                           className="w-full border border-gray-300 rounded-md px-4 py-2 focus:ring-2 focus:ring-primary focus:outline-none"
                         />
                       </div>
-                      <div>
+                      
+                      
+                    </div>
+                    <div className='pt-4 flex flex-col gap-2 items-start ' >
                         <label className="block text-sm font-medium text-gray-700 sm:mb-1">Phone Number</label>
                         <input
                           type="tel"
@@ -83,18 +86,17 @@ const Modal = () => {
                           className="w-full border border-gray-300 rounded-md px-4 py-2 focus:ring-2 focus:ring-primary focus:outline-none"
                         />
                       </div>
-                      <div>
-                        <label className="block text-sm font-medium text-gray-700 sm:mb-1">Company (Optional)</label>
+                    <div className='pt-4 flex flex-col gap-2 items-start '>
+                        <label className="block text-sm font-medium text-gray-700 sm:mb-1">Total square foot of rooms requiring paint</label>
                         <input
                           type="text"
                           name='company'
-                          placeholder="Your company name"
+                          placeholder="Total square foot of rooms requiring paint
+"
                           className="w-full border border-gray-300 rounded-md px-4 py-2 focus:ring-2 focus:ring-primary focus:outline-none"
                         />
                       </div>
-                    </div>
-
-                    <div>
+                    <div className='pt-4 flex flex-col gap-2 items-start '>
                       <label className="block text-sm font-medium text-gray-700 sm:mb-1">Project Description</label>
                       <textarea
                         name='description'

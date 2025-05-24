@@ -14,6 +14,9 @@ const data = [
     title: 'Measure Your Space',
     description:
       'Accurate measurements are essential for determining the right amount of paint needed and ensuring an accurate quote. Follow our easy guide to measure your room’s dimensions.',
+    list: [
+      'Please provide the total square footage of the area in your home that you would like to have painted.'
+    ],  
     dot: <DotIcon />,
     image: img1,
   },
@@ -75,7 +78,7 @@ const OurService = () => {
       >
         <Title48>Our Services</Title48>
         <Title20 className="max-w-[1200px] text-center mt-4">
-        Our ServicesAt Insurance Painters, we offer a comprehensive range of interior painting services designed to transform your home into a stunning reflection of your style. Our team of skilled professionals is dedicated to providing high-quality workmanship and exceptional customer service
+        At Insurance Painters, we offer a comprehensive range of interior painting services designed to transform your home into a stunning reflection of your style. Our team of skilled professionals is dedicated to providing high-quality workmanship and exceptional customer service
         </Title20>
       </motion.div>
 

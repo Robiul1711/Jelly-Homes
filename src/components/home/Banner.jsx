@@ -9,7 +9,7 @@ const Banner = () => {
     <div id="home" className='relative overflow-hidden xl:h-screen'>
       {/* Background image with blur effect */}
       <div className='relative w-full h-[450px] sm:h-[600px] lg:h-[800px] xl:h-[1070px]'>
-        <div className='absolute inset-0 bg-black/50 backdrop-blur-sm xl:backdrop-blur-none z-10'></div>
+        <div className='absolute inset-0 bg-black/25 backdrop-blur-sm xl:backdrop-blur-none z-10'></div>
         <img 
           src={bannerLayer} 
           alt="Tutoring banner" 

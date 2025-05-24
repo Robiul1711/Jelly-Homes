@@ -1,5 +1,8 @@
+/* eslint-disable react/prop-types */
 import logo from "@/assets/Images/logo.png";
 import Title20 from "@/components/Common/Title20";
+import { HashLink } from "react-router-hash-link";
+
 import {
   Facebook,
   Instagram,
@@ -10,7 +13,14 @@ import {
   Youtube,
 } from "lucide-react";
 
-const Footer = () => {
+const navLinks = [
+    { name: "Home", href: "/#home" },
+    { name: "Work", href: "/#work" },
+    { name: "About", href: "/#about" },
+    { name: "Service", href: "/#service" },
+  ];
+
+const Footer = ({scrolled, setScrolled, activeLink, setActiveLink}) => {
   return (
     <footer className="section-padding-x py-8 bg-black">
       <div className="container mx-auto">
@@ -18,10 +28,7 @@ const Footer = () => {
           {/* Logo and Description */}
           <div className="md:max-w-[50%] lg:max-w-[40%]">
             <img src={logo} alt="Company Logo" className="h-16 w-auto mb-5" />
-            <Title20 className="max-w-[512px]">
-              Bank securely and conveniently from your mobile device & products
-              and solutions can benefit your company.
-            </Title20>
+            
             <p className="font-medium md:text-lg text-secondary mt-6 md:mt-10 mb-3">
               Follow us
             </p>
@@ -43,27 +50,67 @@ const Footer = () => {
 
           {/* Links Grid */}
           <div className="grid grid-cols-1 xxs:grid-cols-3 gap-6 md:gap-8 lg:gap-12 mt-6 md:mt-0">
+            <div></div>
             {/* Quick Links */}
             <div>
               <h2 className="text-base md:text-lg font-semibold border-b text-white pb-2">
                 Quick Links
               </h2>
               <ul className="mt-3 md:mt-4 space-y-3 md:space-y-4 text-sm md:text-base text-secondary">
-                {["Home", "About Us", "Collection", "Quality"].map(
-                  (item, index) => (
+                {navLinks.map(
+                  (link, index) => (
+                    // <a
+                    //   href={`${item.href}`}
+                    //   key={index}
+                    //   className="cursor-pointer transition hover:text-primary "
+                    // >
+                    //   {item.name}
+                    // </a>
                     <li
-                      key={index}
-                      className="cursor-pointer transition hover:text-primary "
-                    >
-                      {item}
-                    </li>
+                  key={index}
+                  className="relative text-base cursor-pointer font-semibold group duration-300"
+                >
+                  <HashLink
+                    to={link.href}
+                    scroll={(el) =>
+                      el.scrollIntoView({
+                        behavior: "smooth",
+                        block: "start",
+                      })
+                    }
+                    onClick={() => {
+                      setActiveLink(link.href);
+                    }}
+                    className={`relative font-sans ${
+                      activeLink === link.href
+                        ? "text-primary font-bold"
+                        : scrolled
+                        ? "text-secondary"
+                        : "text-white"
+                    }`}
+                  >
+                    {link.name}
+                    {/* Active underline */}
+                    {activeLink === link.href && (
+                      <span
+                        className="absolute left-0 bottom-0 w-full h-0.5 bg-primary"
+                      />
+                    )}
+                    {/* Hover underline */}
+                    {activeLink !== link.href && (
+                      <span
+                        className="absolute left-0 bottom-0 w-0 h-0.5 bg-primary"
+                      />
+                    )}
+                  </HashLink>
+                </li>
                   )
                 )}
+                
               </ul>
             </div>
-
             {/* Contact Info */}
-            <div>
+            {/* <div>
               <h2 className="text-base md:text-lg text-white font-semibold border-b pb-2">
                 Customer service
               </h2>
@@ -75,7 +122,7 @@ const Footer = () => {
                   <span>Shipping policy</span>
                 </li>
               </ul>
-            </div>
+            </div> */}
             {/* Contact Info */}
             <div>
               <h2 className="text-base md:text-lg text-white font-semibold border-b pb-2">
@@ -84,16 +131,18 @@ const Footer = () => {
               <ul className="mt-3 md:mt-4 space-y-3 md:space-y-4 text-sm md:text-base text-secondary">
                 <li className="flex items-center gap-2 cursor-pointer hover:text-primary">
                   <Mail className="text-primary size-4 md:size-5" />
-                  <span>abc12@gmail.com</span>
+                  <span><span>Info@insurancepainters.com</span></span>
                 </li>
-                <li className="flex items-center gap-2 cursor-pointer hover:text-primary">
+                {/* <li className="flex items-center gap-2 cursor-pointer hover:text-primary">
                   <Phone className="text-primary size-4 md:size-5" />
                   <span>0173934****</span>
-                </li>
+                </li> */}
                 <li className="flex items-center gap-2 cursor-pointer hover:text-primary">
                   <span>
-                    901 N Pitt Str., Suite 170 <br />
-                    Alexandria, VA 22314, USA
+                    2826 Jacklin rd Unit 205 <br />
+                   Victoria BC V9B3X9
+
+
                   </span>
                 </li>
               </ul>

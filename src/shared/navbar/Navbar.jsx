@@ -1,3 +1,4 @@
+/* eslint-disable react/prop-types */
 import React, { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import logo from "@/assets/Images/logo.png";
@@ -6,7 +7,7 @@ import { HashLink } from "react-router-hash-link";
 import ButtonCustom from "@/components/Common/ButtonCustom";
 import Modal from "@/components/Common/Modal";
 
-const Navbar = () => {
+const Navbar = ({scrolled, setScrolled, activeLink, setActiveLink}) => {
   const navLinks = [
     { name: "Home", href: "/#home" },
     { name: "Work", href: "/#work" },
@@ -15,9 +16,7 @@ const Navbar = () => {
     { name: "Contact Us", href: "/#contact" },
   ];
 
-  const [scrolled, setScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
-  const [activeLink, setActiveLink] = useState("/#home");
 
   useEffect(() => {
     const handleScroll = () => {
